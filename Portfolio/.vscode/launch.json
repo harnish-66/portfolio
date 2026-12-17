@@ -1,0 +1,1 @@
+{"version":"0.2.0","configurations":[{"name":"Portfolio Studio","type":"node","request":"launch","program":"${workspaceFolder}/server.js","serverReadyAction":{"pattern":"Studio (http://\\S+)","action":"openExternally"}}]}
